@@ -1,33 +1,12 @@
 package com.example.demo.controllers;
 
-import org.springframework.stereotype.Controller;
-import org.springframework.web.bind.annotation.GetMapping;
-
-@Controller
-public class PageController {
-
-    @GetMapping("/")
-    public String home() {
-        return "index";
-    }
-
-    @GetMapping("/login")
-    public String login() {
-        return "login";
-    }
-
-    @GetMapping("/register")
-    public String register() {
-        return "register";
-    }
-
-    @GetMapping("/dashboard")
-    public String userDashboard() {
-        return "user-dashboard";
-    }
-
-    @GetMapping("/admin")
-    public String adminDashboard() {
-        return "admin-dashboard";
+/**
+ * Former Thymeleaf page routes lived here (/, /login, /register, /dashboard, /admin).
+ * They are disabled: this project has no Thymeleaf dependency or templates.
+ * Add {@code spring-boot-starter-thymeleaf} and templates under
+ * {@code src/main/resources/templates} before restoring a {@code @Controller}.
+ */
+public final class PageController {
+    private PageController() {
     }
 }
